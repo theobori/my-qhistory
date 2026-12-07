@@ -107,11 +107,11 @@
         "treefmt-nix": "treefmt-nix"
       },
       "locked": {
-        "lastModified": 1796594548,
-        "narHash": "sha256-WiPIA8H6fIXrTn6EiiQy3gg6blAcTrSsYkZYyTtjwJk=",
+        "lastModified": 1796681573,
+        "narHash": "sha256-Mo885HhxNDLWeiB0rvOLrzfctZmbq1JVN/4vEC9bnBo=",
         "owner": "theobori",
         "repo": "qhistory",
-        "rev": "f4c9220b4d12cc29e3b86faaeaaf22a44898ac5b",
+        "rev": "f4bdb10866cbf1bdbfbca2a999e7d3a226116643",
         "type": "github"
       },
       "original": {
