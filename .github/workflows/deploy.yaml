@@ -31,7 +31,7 @@ jobs:
       - name: Build my static web gallery
         run: nix build --print-build-logs
       - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v5
         with:
           path: 'result'
       - name: Deploy to GitHub Pages
